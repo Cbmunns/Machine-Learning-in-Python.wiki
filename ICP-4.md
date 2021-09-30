@@ -5,7 +5,7 @@ Description: Find correlations between features and targets
 Objective: find the correlation between ‘survived’ (target column) and ‘sex’ column for the Titanic use case in class. Do you think we should keep this feature?
 
 Implementation:
-![](https://github.com/Cbmunns/ICP4/blob/master/Screenshots/Lab%201.PNG)
+![](https://github.com/Cbmunns/Machine-Learning-in-Python/blob/master/ICP%204/Screenshots/Lab%201.PNG)
 
 Video: [Lab 1](https://drive.google.com/file/d/1Y77E1Lwq0ZDLhCskpbrKwSnEK46OArNK/view?usp=sharing)
 
@@ -20,7 +20,7 @@ Description: Implement Naive Bayes on a data set
 Objective: Using Naive Bayes use train_test_split to separate a whole data file and then find the score and classification_report of the test/prediction data.
 
 Implementation:
-![](https://github.com/Cbmunns/ICP4/blob/master/Screenshots/Lab%202.PNG)
+![](https://github.com/Cbmunns/Machine-Learning-in-Python/blob/master/ICP%204/Screenshots/Lab%202.PNG)
 
 Video: [Lab 2](https://drive.google.com/file/d/15sN7J7tx8UpcNLz1Du5uO9NfrIvAzygw/view?usp=sharing)
 
@@ -36,7 +36,7 @@ Description: Implement linear SVM on a data set
 Objective Using linear SVM use train_test_split to separate a whole data file and then find the score and classification_report of the test/prediction data.
 
 Implementation:
-![](https://github.com/Cbmunns/ICP4/blob/master/Screenshots/Lab%203.PNG)
+![](https://github.com/Cbmunns/Machine-Learning-in-Python/blob/master/ICP%204/Screenshots/Lab%203.PNG)
 
 Video: [Lab 3](https://drive.google.com/file/d/1ujAKSvkMukRr4QvMNHae2Kv1GVPdEQh-/view?usp=sharing)
 
