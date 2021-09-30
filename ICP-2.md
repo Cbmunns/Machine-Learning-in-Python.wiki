@@ -60,10 +60,10 @@ Description: Read the file line by line, turn those line into lists of char. Par
 
 Example 1
 ![](https://github.com/Cbmunns/Machine-Learning-in-Python/blob/master/ICP%202/Screenshots/Lab_3.1.1.PNG)
-![](https://github.com/Cbmunns/Machine-Learning-in-Python/blob/master/ICP%202/Screenshots/Lab_3.1.2.PNG)
+![](https://github.com/Cbmunns/Machine-Learning-in-Python/blob/master/ICP%202/Screenshots/Lab3.1.2.PNG)
 
 Example 2
-![](https://github.com/Cbmunns/Machine-Learning-in-Python/blob/master/ICP%202/Screenshots/3.2.1.PNG)
-![](https://github.com/Cbmunns/Machine-Learning-in-Python/blob/master/ICP%202/Screenshots/3.2.2.PNG)
+![](https://github.com/Cbmunns/Machine-Learning-in-Python/blob/master/ICP%202/Screenshots/Lab_3.2.1.PNG)
+![](https://github.com/Cbmunns/Machine-Learning-in-Python/blob/master/ICP%202/Screenshots/Lab_3.2.2.PNG)
 
 [Example video](https://drive.google.com/file/d/1YxqzOWMnmObUAWwLJ5p3oeXHV142Dbir/view?usp=sharing)
