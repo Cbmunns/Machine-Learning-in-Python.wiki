@@ -4,11 +4,13 @@ Objective: Add additional convolutional layers to make you model more robust
 
 Implementation:  
 ![](https://github.com/Cbmunns/Machine-Learning-in-Python/blob/master/ICP11/Screenshots/ICP11_1.PNG)
-![](https://github.com/Cbmunns/Machine-Learning-in-Python/blob/master/ICP11/Screenshots/ICP11_2.PNG)
-<h1>Original Model with ~71% accuracy:  </h1>  
+![](https://github.com/Cbmunns/Machine-Learning-in-Python/blob/master/ICP11/Screenshots/ICP11_2.PNG)  
+
+Original Model with ~71% accuracy:  
   
-![](https://github.com/Cbmunns/Machine-Learning-in-Python/blob/master/ICP11/Screenshots/ICP11_9.PNG)
-<h1>Updated Model:  </h1>  
+![](https://github.com/Cbmunns/Machine-Learning-in-Python/blob/master/ICP11/Screenshots/ICP11_9.PNG)  
+
+Updated Model:    
   
 ![](https://github.com/Cbmunns/Machine-Learning-in-Python/blob/master/ICP11/Screenshots/ICP11_3.PNG)
 ![](https://github.com/Cbmunns/Machine-Learning-in-Python/blob/master/ICP11/Screenshots/ICP11_4.PNG)
